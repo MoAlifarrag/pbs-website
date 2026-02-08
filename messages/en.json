@@ -1,0 +1,167 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About Us",
+        "services": "Services",
+        "projects": "Projects",
+        "contact": "Contact"
+    },
+    "hero": {
+        "title": "Building the Future with",
+        "subtitle": "Pro Build Smart",
+        "description": "A strategic partnership delivering high-quality construction and industrial projects with over 20 years of experience.",
+        "viewProjects": "View Projects",
+        "contactUs": "Contact Us",
+        "scrollDown": "Scroll Down"
+    },
+    "stats": {
+        "experience": "Years of Experience",
+        "projects": "Projects Completed",
+        "engineers": "Expert Engineers",
+        "satisfaction": "Client Satisfaction"
+    },
+    "about": {
+        "title": "About Us",
+        "subtitle": "Building Trust Through Excellence.",
+        "description": "Pro Build Smart (PBS) stands at the forefront of the construction industry, delivering strategic partnerships and high-quality industrial projects. With over two decades of experience, we combine technical expertise with a commitment to safety and innovation.",
+        "features": {
+            "experience": "Over 20 Years of Experience",
+            "quality": "Commitment to Quality & Safety",
+            "partnership": "Strategic Partnership Approach",
+            "portfolio": "Diverse Industrial Portfolio"
+        },
+        "learnMore": "Learn More About Us"
+    },
+    "features": {
+        "title": "Why Choose PBS?",
+        "subtitle": "Excellence in Every Detail",
+        "description": "We combine technical strength, strategic planning, and decades of experience to deliver projects that stand the test of time.",
+        "items": {
+            "experience": {
+                "title": "Accumulated Experience",
+                "description": "Over 20 years of combined industry expertise in construction and industrial projects."
+            },
+            "technical": {
+                "title": "Technical Capability",
+                "description": "Proven track record in handling technically demanding and complex developments."
+            },
+            "execution": {
+                "title": "Strong Execution",
+                "description": "Dedicated on-ground teams ensuring precision and high-quality delivery."
+            },
+            "management": {
+                "title": "Integrated Management",
+                "description": "Seamless coordination and project management for efficient workflows."
+            },
+            "quality": {
+                "title": "Quality & Safety",
+                "description": "Uncompromising commitment to safety standards and superior quality control."
+            },
+            "client": {
+                "title": "Client-Focused",
+                "description": "Flexible delivery approaches tailored to meet specific client needs."
+            }
+        }
+    },
+    "projects": {
+        "title": "Portfolio",
+        "subtitle": "Featured Projects",
+        "viewAll": "View All Projects",
+        "categories": {
+            "industrial": "Industrial",
+            "healthcare": "Healthcare",
+            "commercial": "Commercial"
+        }
+    },
+    "cta": {
+        "title": "Ready to Start Your Project?",
+        "description": "Let's discuss how we can bring your vision to life with quality and precision.",
+        "button": "Get in Touch"
+    },
+    "footer": {
+        "description": "A strategic partnership delivering high-quality construction and industrial projects with over 20 years of experience.",
+        "quickLinks": "Quick Links",
+        "contact": "Contact Us",
+        "follow": "Follow Us",
+        "address": "King Faisal Rd., Ar Rakah Al Janubiyah Dist.\nAl Khobar, Saudi Arabia\nP.O BOX: 1861",
+        "rights": "All rights reserved."
+    },
+    "contact": {
+        "title": "Contact Us",
+        "subtitle": "Get in touch to discuss your next project.",
+        "getInTouch": "Get in Touch",
+        "sendMessage": "Send Message",
+        "address": "Address",
+        "phone": "Phone",
+        "email": "Email",
+        "hours": "Business Hours",
+        "hoursDetails": "Saturday - Wednesday: 8:00am - 5:00pm\nThursday: 8:00am - 1:00pm\nFriday: Closed",
+        "form": {
+            "name": "Name",
+            "namePlaceholder": "Your Name",
+            "email": "Email",
+            "emailPlaceholder": "your@email.com",
+            "subject": "Subject",
+            "subjectPlaceholder": "Project Inquiry",
+            "message": "Message",
+            "messagePlaceholder": "Tell us about your project...",
+            "send": "Send Message"
+        }
+    },
+    "aboutPage": {
+        "title": "About Pro Build Smart",
+        "subtitle": "A strategic partnership built on trust, expertise, and a shared vision for excellence.",
+        "overview": {
+            "title": "Company Overview",
+            "intro": "PBS (Pro Build Smart) is a strategic partnership formed through the alignment of Pro Build Contracting and Smart, creating a unified platform for delivering high-quality construction and industrial projects.",
+            "experience": "The partnership brings together over 20 years of accumulated industry experience with a modern, execution-driven approach. It is supported by proven involvement in industrial, residential, healthcare, and high-end developments, including factories, hospitals, premium villas, and palaces.",
+            "approach": "Operating under an integrated structure, PBS delivers reliable, efficient, and quality-focused solutions, ensuring strong coordination, technical strength, and long-term value for clients."
+        },
+        "whyPBS": {
+            "title": "Why PBS?",
+            "subtitle": "Our core strengths that drive project success and set us apart in the industry.",
+            "strengths": {
+                "experience": "20+ years of unified industry experience.",
+                "capability": "Proven capability in technically demanding projects.",
+                "execution": "Strong execution and on-ground teams.",
+                "management": "Integrated project management and coordination.",
+                "quality": "Quality, safety, and schedule control.",
+                "client": "Client-focused and flexible delivery approach."
+            }
+        }
+    },
+    "servicesPage": {
+        "title": "Our Services",
+        "subtitle": "Comprehensive construction and industrial solutions tailored to your needs.",
+        "items": {
+            "contracting": {
+                "title": "General Contracting",
+                "description": "Comprehensive construction services for diverse project types, ensuring quality and durability."
+            },
+            "industrial": {
+                "title": "Industrial & Factory Construction",
+                "description": "Specialized construction for industrial facilities, plants, and manufacturing units."
+            },
+            "residential": {
+                "title": "Residential & High-End Developments",
+                "description": "Luxury villas, palaces, and premium residential complexes tailored to client lifestyles."
+            },
+            "healthcare": {
+                "title": "Healthcare & Hospital Projects",
+                "description": "State-of-the-art construction for medical facilities, ensuring compliance with health standards."
+            },
+            "management": {
+                "title": "Project & Construction Management",
+                "description": "End-to-end management services to oversee project timelines, budgets, and quality."
+            },
+            "design": {
+                "title": "Design Coordination & Value Engineering",
+                "description": "Optimizing design and costs without compromising on quality or functionality."
+            },
+            "turnkey": {
+                "title": "Turnkey & EPC Solutions",
+                "description": "Complete Engineering, Procurement, and Construction services from concept to handover."
+            }
+        }
+    }
+}
